@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyGram - Social Media</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Styling the overall page background and font directly in the head */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #d88989;
+            margin: 0;
+            padding: 0;
+        }
+        .feed-container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">MyGram</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#messages">Messages</a></li>
+                <li><a href="#profile">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="feed-container">
+        <article class="post">
+            <div class="post-header">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXYmusahT_n9EEx11BylSaq9KNdW5rpNG_lw&s" alt="Profile Pic" class="profile-pic">
+                <strong style="color: rgb(255, 255, 255);">coder_life</strong>
+            </div>
+            
+            <div class="post-content">
+                <p style="color: #fdfdfd; font-size: 15px; margin: 10px 15px;">
+                    Check out this awesome video from my desktop! 
+         
+                </p>
+                
+                <video width="100%" controls autoplay muted loop>
+                    <source src="sm.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <div class="post-actions">
+                <button style="color: rgba(233, 48, 48, 0.993);">❤️ Like</button>
+                <button style="color: rgb(255, 255, 255);">💬 Comment</button>
+                <button style="color: rgb(255, 255, 255);">↗️ Share</button>
+            </div>
+        </article>
+    </main>
+
+    <footer class="main-footer">
+        <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+        </ul>
+        <p>&copy; 2026 MyGram by Yug</p>
+    </footer>
+
+</body>
+</html>
