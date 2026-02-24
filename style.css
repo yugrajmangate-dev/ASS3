@@ -1,0 +1,104 @@
+/* --- Header & Navigation --- */
+.main-header {
+    background-color: #000000;
+    border-bottom: 1px solid #000000;
+    position: sticky; /* Keeps the header at the top when scrolling */
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 975px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: cursive; /* Gives it an Instagram-like vibe */
+    color: #ffc0c0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color:  #ffb2b2;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #0095f6; /* Instagram blue */
+}
+
+/* --- Post Feed --- */
+.post {
+    background-color: #000000;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    gap: 12px;
+}
+
+.profile-pic {
+    border-radius: 50%;
+    border: 4px solid #cc0044; /* Instagram gradient feel */
+    padding: 7px;
+}
+
+.post-actions {
+    padding: 12px 15px;
+    border-top: 1px solid #ffffff;
+    display: flex;
+    gap: 15px;
+}
+
+.post-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #262626;
+}
+
+/* --- Footer --- */
+.main-footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #fafafa;
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 0 0 10px 0;
+    padding: 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #8e8e8e;
+}
